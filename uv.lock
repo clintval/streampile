@@ -602,20 +602,20 @@ wheels = [
 
 [[package]]
 name = "pybgzf"
-version = "0.2.0"
+version = "0.2.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fe/be/c20875c293b208b9bbfcb4492198d25a91c31958b595709361820254da60/pybgzf-0.2.0.tar.gz", hash = "sha256:c5c811bce3fe8f4106435c5571ebfa007c736eda937f19ed1f4bc409db286601", size = 147309, upload-time = "2026-10-06T16:10:34.483Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fe/98/f4e755aeded067f625431b5c2a18685b3f8f520a79c778d26dd21cd6a61b/pybgzf-0.2.1.tar.gz", hash = "sha256:3d7514c744934289397656d003d22d77b9ae144464d111907f1c18d91bcf3341", size = 147380, upload-time = "2026-11-23T19:56:28.122Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2b/46/1837f8e2606a7c4f2046b04d9b17fe6379bbb5a6a6750d81d239f1b391d1/pybgzf-0.2.0-cp311-abi3-macosx_10_12_x86_64.whl", hash = "sha256:50b39883d7b58ac359236cc8b86c18fa5760185d3c8c5f17a468f3d54cef06d5", size = 559380, upload-time = "2026-10-06T16:10:22.919Z" },
-    { url = "https://files.pythonhosted.org/packages/53/b6/df2a0f80dea3fb4f37247adf69c342e66585c5052728e4796a1e8f7240f9/pybgzf-0.2.0-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:cc35f2fb27f566927f1992d02c6a71187854ec6da81e8e5586234dbfa75b48c2", size = 534030, upload-time = "2026-10-06T16:10:24.596Z" },
-    { url = "https://files.pythonhosted.org/packages/9b/5a/721592d1fd7160cdbd67d2122c9b02c6ff289f537568920747be3db288ec/pybgzf-0.2.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:df06186f55979b767e2a33115f510c7f20729ac791848bf3c8e4deef6448fc28", size = 616653, upload-time = "2026-10-06T16:10:26.443Z" },
-    { url = "https://files.pythonhosted.org/packages/39/96/06bff88fa1974b638465038d753a12a13d18cd2815a7f375ebb007ddb202/pybgzf-0.2.0-cp311-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:279bf6962e1b57bc8110eacf48ef5278030abf5123a9b62157558d378751bac7", size = 610066, upload-time = "2026-10-06T16:10:27.869Z" },
-    { url = "https://files.pythonhosted.org/packages/d9/99/e4f6a56f7833b521d44312bced6a5cfd7b88ec8d0cebf5067c8f0f26efb9/pybgzf-0.2.0-cp311-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:d925845b9105882b083202928c6893b12b3351c224accdbda937235cafc30877", size = 783631, upload-time = "2026-10-06T16:10:29.94Z" },
-    { url = "https://files.pythonhosted.org/packages/c0/6f/c3978d23e1dae2afa3654b7e1703051b26509826ecb45a988856ce7dac3e/pybgzf-0.2.0-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:8bc20d26cc90643612b7e053937212cc6e50fca7a118d550d68970631de3b10e", size = 831467, upload-time = "2026-10-06T16:10:31.705Z" },
-    { url = "https://files.pythonhosted.org/packages/f8/bd/396626815c9d0383bee5e1a5652a7d1c8e4b769ad75f529cbb3d01ca5c41/pybgzf-0.2.0-cp311-abi3-win_amd64.whl", hash = "sha256:1ec13b22e278b8ac5faa60a0350bc3d327324face0e0a2b737fa7f8b9a33cda1", size = 455139, upload-time = "2026-10-06T16:10:33.115Z" },
+    { url = "https://files.pythonhosted.org/packages/53/e7/b334d451224e968b519748dc824dfc7cecab0fa514d3989922194c6e3a76/pybgzf-0.2.1-cp311-abi3-macosx_10_12_x86_64.whl", hash = "sha256:e5da554506c6c006459970cbf6c19e1df99de67e3f23a8e42c0f0fc759376f19", size = 559082, upload-time = "2026-11-23T19:56:15.248Z" },
+    { url = "https://files.pythonhosted.org/packages/a0/68/3007ec160adbe6fea92ca282ca6970dc3cc7c3892583fd747a41b120c9ea/pybgzf-0.2.1-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:f1f07e02e9d01fa782868c9844d2b756eebc99b314b56daedf01307c113c3f50", size = 539594, upload-time = "2026-11-23T19:56:16.786Z" },
+    { url = "https://files.pythonhosted.org/packages/1b/a0/58b52140b8aa189d307d4f4e0404bceb89701ad987abd50c1dad4324a1e1/pybgzf-0.2.1-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:07704e3c8940f7e2d446965fe60e656fd0970cd5114058ebd742e8dce4215ca6", size = 619692, upload-time = "2026-11-23T19:56:18.161Z" },
+    { url = "https://files.pythonhosted.org/packages/f3/0a/7b5cb3dd7f969981368bfc7bda2a64d0eb4242f3bd0a39b5cc59ffc7b3f9/pybgzf-0.2.1-cp311-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:40149859492edaf9f3d0a60a41648fb03cad37503a396635ef09c558bb1e4802", size = 612415, upload-time = "2026-11-23T19:56:19.679Z" },
+    { url = "https://files.pythonhosted.org/packages/6e/c7/b55bbe8bf1fcb2bc3884728a3c5a449e6d911398addd2dfeac95aa2b4a3c/pybgzf-0.2.1-cp311-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:99b44f3c6e1ae57428149a0b3db8b19198b1c19aca32bd57fd6f9c903b0cbcb0", size = 787250, upload-time = "2026-11-23T19:56:24.148Z" },
+    { url = "https://files.pythonhosted.org/packages/fa/1a/a7eea01405fd4f4cfb43ad7b67c038bb8ae105fccfec3a0807be595781e7/pybgzf-0.2.1-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:6d399dea11c2e86d8c6028102b0ed21571dccfef85c337474558b6978b0d2cbd", size = 834533, upload-time = "2026-11-23T19:56:25.702Z" },
+    { url = "https://files.pythonhosted.org/packages/33/14/06f35ab9806821a3c0981f0025a404ea8d065f3b825d507b02838912b7c4/pybgzf-0.2.1-cp311-abi3-win_amd64.whl", hash = "sha256:7e012cdf4151ec3d925c9a2cdfc6b0b175e15ae7978bb38384da6dce286b8567", size = 461908, upload-time = "2026-11-23T19:56:27.01Z" },
 ]
 
 [[package]]
