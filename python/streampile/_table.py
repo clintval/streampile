@@ -220,7 +220,7 @@ class TabulationWriter(TsvWriter[TabulatedBase], FixedRecordType):
 
     @SubscriptableClassmethod
     @classmethod
-    def from_path(  # type: ignore[override]  # pyright: ignore[reportIncompatibleVariableOverride]  # ty: ignore[incompatible-attribute-override]
+    def from_path(  # type: ignore[override]  # pyright: ignore[reportIncompatibleVariableOverride]
         cls,
         path: Path | str,
         /,
